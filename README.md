@@ -2,9 +2,9 @@
 A log of what I learn, the labs I complete and the projects I build.
 
 ## Day 1
-- Started TryHackMe Pre Security
-Connecting:** I connect over SSH on port 2220 from Windows PowerShell.
-`ssh bandit0@bandit.labs.overthewire.org -p 2220`
+- Started TryHackMe Pre Security.
+- **Connecting:** I connect over SSH on port 2220 from Windows PowerShell.
+  `ssh bandit0@bandit.labs.overthewire.org -p 2220`
 
 | Level | Challenge | Commands I used | What I learned |
 |---|---|---|---|
